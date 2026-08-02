@@ -1,0 +1,8 @@
+﻿export {
+  HAND_CONNECTIONS,
+  MAX_HANDS,
+  PERFORMANCE_MAX_HANDS,
+  TARGET_VIDEO_WIDTH,
+  TARGET_VIDEO_HEIGHT,
+  XRAY_STRIP_HEIGHT_RATIO,
+} from '../client/src/constants';
